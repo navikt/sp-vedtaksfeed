@@ -1,8 +1,10 @@
-# helse-vedtaksfeed
+# sp-vedtaksfeed
 
-![Bygg og deploy](https://github.com/navikt/helse-vedtaksfeed/actions/workflows/main.yml/badge.svg)
+![Bygg og deploy](https://github.com/navikt/sp-vedtaksfeed/actions/workflows/main.yml/badge.svg)
 
 Formidler utbetalte og annullerte sykepenger fra Spleis til Infotrygd. Infotrygd leser dem som en feed med løpende sekvensnummer.
+
+Imaget heter `sp-vedtaksfeed` som repoet, men Nais-applikasjonen heter av historiske grunner `vedtaksfeed` og ikke `sp-vedtaksfeed`.
 
 ## Hva appen gjør
 

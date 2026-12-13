@@ -22,7 +22,7 @@ dependencies {
     testImplementation(libs.mockk)
     testImplementation(libs.awaitility)
     testImplementation(libs.tbdLibs.signedJwtIssuerTest) {
-        // Jetty-BOM-en fra no.nav.sykepenger.kotlin er Jetty 12, mens org.wiremock:wiremock bruker Jetty 11
+        // Jetty-BOM-en fra no.nav.sykepenger.gradle-plugins.kotlin er Jetty 12, mens org.wiremock:wiremock bruker Jetty 11
         exclude(group = "org.wiremock", module = "wiremock")
     }
     testImplementation(libs.wiremock)
