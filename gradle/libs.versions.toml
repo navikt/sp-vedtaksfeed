@@ -5,7 +5,7 @@ sykepengerGradlePlugins = "20261214.0829"
 [libraries]
 ktor-server-auth-jwt = { module = "io.ktor:ktor-server-auth-jwt" }
 
-awaitility = "org.awaitility:awaitility:4.4.0"
+awaitility = "org.awaitility:awaitility:4.4.1"
 commons-codec = "commons-codec:commons-codec:1.23.0"
 mockk = "io.mockk:mockk:1.14.13"
 wiremock = "org.wiremock:wiremock-jetty12:3.13.3"
